@@ -1,7 +1,11 @@
 name: Build IOS
 run-name: Build IOS
 on:
-  workflow_dispatch: {}
+    workflow_dispatch:
+    push:
+        # push tag时触发
+        tags:
+            - v*
 jobs:
   Build_IOS:
     runs-on: macos-15
